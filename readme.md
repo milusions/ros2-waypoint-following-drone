@@ -1,7 +1,7 @@
 # Simulation of a Waypoint Following Drone
 
 This program simulates a drone that can follow a given waypoint.
-It uses ros2 humble running as a Offboard Controller to sent the position information to PX4.
+It uses ROS2 Humble running as a Offboard Controller to send the position information to PX4.
 
 The program executes the waypoint in sequence and then calls the return-to-launch function of the PX4.
 
